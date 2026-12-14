@@ -1,0 +1,27 @@
+{
+  "input_rows": 541909,
+  "exact_duplicate_rows": 5268,
+  "anonymous_rows": 135080,
+  "nonpositive_price_rows": 2517,
+  "reference_date": "2011-12-01 00:00:00",
+  "rows_on_or_after_reference": 25525,
+  "archive_sha256": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b",
+  "eligible_customers": 4297,
+  "ledger_rows": 513921,
+  "net_revenue_cents": 933620404,
+  "silhouette_by_k": {
+    "2": 0.4245986258953485,
+    "3": 0.32618095873469716,
+    "4": 0.3331408357467177,
+    "5": 0.3268090817473202
+  },
+  "selected_k": 2,
+  "bootstrap_ari_mean": 0.9735561187238766,
+  "bootstrap_ari_min": 0.9375452231250164,
+  "winsor_caps": {
+    "recency": 361.0799999999999,
+    "frequency": 28.0,
+    "monetary_cents": 1767915.7999999954
+  },
+  "sql_reconciliation_passed": true
+}
